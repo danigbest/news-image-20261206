@@ -1,7 +1,19 @@
-# The World in One Page — 6 December 2026
+# news-image-20261206
+
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/danigbest/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/danigbest/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A one-page newspaper poster summing up the world's news of Sunday,
-6 December 2026, rendered as a 1024x1024 PNG.
+6 December 2026, rendered as a 1024x1024 PNG. Entered in the
+[make.fun bounty "Sum up 6 December's world news in one image"](https://make.fun/bounty/news-image-20261206).
+
+## Run it
+
+```sh
+python3 render.py
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
 
 ## The day's stories
 
@@ -48,3 +60,7 @@ Two runs of `main.py` produce byte-identical `entry.png` files.
 ## License
 
 MIT — see LICENSE.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yd0kk0az&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
